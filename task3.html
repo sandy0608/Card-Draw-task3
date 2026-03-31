@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>主線任務二：玩家卡片組</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+    <h1>主線任務二：玩家卡片組</h1>
+    
+    <div class="main-layout">
+        
+        <div class="left-panel">
+            <button id="draw-btn">✨ 單抽一次 ✨</button>
+            <div id="result-container"></div>
+        </div>
+
+        <div class="right-panel">
+            <h2 style="color:#cfb159;">我的卡片盒</h2>
+            <div id="inventory-display" class="inventory-container"><p id="empty-message" style="color: rgba(255,255,255,0.4); width: 100%; text-align: center; margin-top: 50px;">
+            目前還沒有卡片，快去抽一張吧！
+        </p></div>
+        </div>
+        <div class="inventory-header">
+    <h2>我的卡片盒</h2>
+    <button onclick="clearDeck()" class="clear-btn">清空所有卡片</button>
+</div>
+
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
